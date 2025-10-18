@@ -1,0 +1,43 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon?
+._*
+.Spotlight-V100
+.Trashes
+.fseventsd/
+
+# VSCode
+.vscode/
+*.code-workspace
+
+# R / RStudio
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user/
+.Rapp.history
+.Renviron
+.Renviron.local
+.Rout
+.Rcheck/
+*.Rcheck/
+*.tar.gz
+
+# Package build / artifacts
+vignettes/*.html
+vignettes/*.pdf
+inst/doc/*
+build/
+pkgdown/
+*_cache/
+
+# Editors / temp files
+*~
+.*.swp
+*.swo
+*.bak
+
+# Windows
+Thumbs.db

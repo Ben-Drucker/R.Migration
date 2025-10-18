@@ -1,0 +1,16 @@
+Encoding: UTF-8
+Package: R.Migration
+Type: Package
+Title: Helps migrate packages from one version of R to another.
+Version: 1.0
+Date: 2025-10-16
+Author: Ben Drucker
+Maintainer: <ben.drucker@icloud.com>
+Description: Helps migrate packages from one version of R to another. Includes error logging functionality and modular installation of packages.
+License: AGPL-3
+Imports:
+    glue,
+    sessioninfo,
+    remotes,
+    BiocManager
+RoxygenNote: 7.3.3
